@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="820" viewBox="0 0 1120 820">
+<style>text{font-family:Arial,Helvetica,sans-serif}.small{font-size:11px}.label{font-size:12px;font-weight:600}.muted{fill:#5f6b73}.title{font-size:20px;font-weight:700}</style>
+<rect width="100%" height="100%" fill="#fbfcfd"/>
+<text x="32" y="36" class="title" fill="#1e2b32">Sampled BTC Flow Review</text>
+<text x="32" y="58" class="small muted">Edges are public-chain observations from included mempool snapshots. Labels are conservative.</text>
+<text x="72" y="94" class="label" fill="#5a4aa0">Input sets</text>
+<text x="350" y="70" class="label" fill="#9a6200">FBI-listed sample wallets</text>
+<text x="620" y="96" class="label" fill="#22627d">Observed next hops</text>
+<text x="920" y="56" class="label" fill="#5c6770">Unlabeled onward outputs</text>
+<path d="M 778 610 C 840 610, 830 580, 892 580" stroke="#8b9aa4" stroke-width="3.71" fill="none" opacity="0.58"/>
+<path d="M 498 524 C 560 524, 830 580, 892 580" stroke="#d9992b" stroke-width="3.77" fill="none" opacity="0.58"/>
+<path d="M 498 152 C 560 152, 830 630, 892 630" stroke="#d9992b" stroke-width="3.77" fill="none" opacity="0.58"/>
+<path d="M 778 470 C 840 470, 830 430, 892 430" stroke="#8b9aa4" stroke-width="3.85" fill="none" opacity="0.58"/>
+<path d="M 218 284 C 280 284, 260 276, 322 276" stroke="#8e7be1" stroke-width="3.88" fill="none" opacity="0.58"/>
+<path d="M 218 140 C 280 140, 260 276, 322 276" stroke="#8e7be1" stroke-width="3.88" fill="none" opacity="0.58"/>
+<path d="M 778 190 C 840 190, 830 730, 892 730" stroke="#8b9aa4" stroke-width="5.09" fill="none" opacity="0.58"/>
+<path d="M 498 90 C 560 90, 830 680, 892 680" stroke="#d9992b" stroke-width="5.09" fill="none" opacity="0.58"/>
+<path d="M 218 212 C 280 212, 260 400, 322 400" stroke="#8e7be1" stroke-width="5.24" fill="none" opacity="0.58"/>
+<path d="M 778 330 C 840 330, 830 180, 892 180" stroke="#8b9aa4" stroke-width="5.28" fill="none" opacity="0.58"/>
+<path d="M 498 276 C 560 276, 540 330, 602 330" stroke="#d9992b" stroke-width="5.28" fill="none" opacity="0.58"/>
+<path d="M 778 540 C 840 540, 830 330, 892 330" stroke="#8b9aa4" stroke-width="5.92" fill="none" opacity="0.58"/>
+<path d="M 498 400 C 560 400, 540 540, 602 540" stroke="#d9992b" stroke-width="5.93" fill="none" opacity="0.58"/>
+<path d="M 778 190 C 840 190, 830 130, 892 130" stroke="#8b9aa4" stroke-width="6.19" fill="none" opacity="0.58"/>
+<path d="M 498 462 C 560 462, 830 380, 892 380" stroke="#d9992b" stroke-width="6.42" fill="none" opacity="0.58"/>
+<path d="M 498 462 C 560 462, 540 470, 602 470" stroke="#d9992b" stroke-width="6.46" fill="none" opacity="0.58"/>
+<path d="M 778 260 C 840 260, 830 80, 892 80" stroke="#8b9aa4" stroke-width="6.95" fill="none" opacity="0.58"/>
+<path d="M 218 212 C 280 212, 260 214, 322 214" stroke="#8e7be1" stroke-width="7.04" fill="none" opacity="0.58"/>
+<path d="M 778 470 C 840 470, 830 480, 892 480" stroke="#8b9aa4" stroke-width="7.06" fill="none" opacity="0.58"/>
+<path d="M 778 610 C 840 610, 830 530, 892 530" stroke="#8b9aa4" stroke-width="7.08" fill="none" opacity="0.58"/>
+<path d="M 498 152 C 560 152, 540 260, 602 260" stroke="#d9992b" stroke-width="7.22" fill="none" opacity="0.58"/>
+<path d="M 218 212 C 280 212, 260 152, 322 152" stroke="#8e7be1" stroke-width="7.26" fill="none" opacity="0.58"/>
+<path d="M 498 90 C 560 90, 540 190, 602 190" stroke="#d9992b" stroke-width="7.41" fill="none" opacity="0.58"/>
+<path d="M 498 524 C 560 524, 540 610, 602 610" stroke="#d9992b" stroke-width="7.51" fill="none" opacity="0.58"/>
+<path d="M 218 212 C 280 212, 260 90, 322 90" stroke="#8e7be1" stroke-width="7.64" fill="none" opacity="0.58"/>
+<path d="M 778 120 C 840 120, 830 230, 892 230" stroke="#8b9aa4" stroke-width="7.67" fill="none" opacity="0.58"/>
+<path d="M 218 212 C 280 212, 260 524, 322 524" stroke="#8e7be1" stroke-width="7.92" fill="none" opacity="0.58"/>
+<path d="M 498 214 C 560 214, 540 120, 602 120" stroke="#d9992b" stroke-width="8.04" fill="none" opacity="0.58"/>
+<path d="M 778 400 C 840 400, 830 280, 892 280" stroke="#8b9aa4" stroke-width="8.24" fill="none" opacity="0.58"/>
+<path d="M 218 212 C 280 212, 260 338, 322 338" stroke="#8e7be1" stroke-width="8.41" fill="none" opacity="0.58"/>
+<path d="M 218 212 C 280 212, 260 462, 322 462" stroke="#8e7be1" stroke-width="8.47" fill="none" opacity="0.58"/>
+<path d="M 498 338 C 560 338, 540 400, 602 400" stroke="#d9992b" stroke-width="8.50" fill="none" opacity="0.58"/>
+<rect x="38" y="122" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="130" y="138" text-anchor="middle" class="small" fill="#1e2b32">18nUzFtp...jjNQBS</text>
+<text x="130" y="152" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<rect x="38" y="194" width="184" height="36" rx="5" fill="#e8e3ff" stroke="#5a4aa0" stroke-width="1"/>
+<text x="130" y="210" text-anchor="middle" class="small" fill="#1e2b32">1HckjUpR...oYmLaZ</text>
+<text x="130" y="224" text-anchor="middle" class="small muted">Recurring upstream/change-like</text>
+<rect x="38" y="266" width="184" height="36" rx="5" fill="#e8e3ff" stroke="#5a4aa0" stroke-width="1"/>
+<text x="130" y="282" text-anchor="middle" class="small" fill="#1e2b32">input_set:7ca76fedbdc2</text>
+<text x="130" y="296" text-anchor="middle" class="small muted">Multi-input transaction input </text>
+<rect x="318" y="72" width="184" height="36" rx="5" fill="#fff1cc" stroke="#9a6200" stroke-width="1"/>
+<text x="410" y="88" text-anchor="middle" class="small" fill="#1e2b32">15FcqYRb...pycGch</text>
+<text x="410" y="102" text-anchor="middle" class="small muted">FBI-listed sample wallet</text>
+<rect x="318" y="134" width="184" height="36" rx="5" fill="#fff1cc" stroke="#9a6200" stroke-width="1"/>
+<text x="410" y="150" text-anchor="middle" class="small" fill="#1e2b32">15emeZ7b...CeVNpS</text>
+<text x="410" y="164" text-anchor="middle" class="small muted">FBI-listed sample wallet</text>
+<rect x="318" y="196" width="184" height="36" rx="5" fill="#fff1cc" stroke="#9a6200" stroke-width="1"/>
+<text x="410" y="212" text-anchor="middle" class="small" fill="#1e2b32">17Z79rZp...nirMUn</text>
+<text x="410" y="226" text-anchor="middle" class="small muted">FBI-listed sample wallet</text>
+<rect x="318" y="258" width="184" height="36" rx="5" fill="#fff1cc" stroke="#9a6200" stroke-width="1"/>
+<text x="410" y="274" text-anchor="middle" class="small" fill="#1e2b32">1BK769Ss...tP8gi3</text>
+<text x="410" y="288" text-anchor="middle" class="small muted">FBI-listed sample wallet</text>
+<rect x="318" y="320" width="184" height="36" rx="5" fill="#fff1cc" stroke="#9a6200" stroke-width="1"/>
+<text x="410" y="336" text-anchor="middle" class="small" fill="#1e2b32">1HwSof6j...kGB4Sn</text>
+<text x="410" y="350" text-anchor="middle" class="small muted">FBI-listed sample wallet</text>
+<rect x="318" y="382" width="184" height="36" rx="5" fill="#fff1cc" stroke="#9a6200" stroke-width="1"/>
+<text x="410" y="398" text-anchor="middle" class="small" fill="#1e2b32">3MSbCJCY...XBc8XJ</text>
+<text x="410" y="412" text-anchor="middle" class="small muted">FBI-listed sample wallet</text>
+<rect x="318" y="444" width="184" height="36" rx="5" fill="#fff1cc" stroke="#9a6200" stroke-width="1"/>
+<text x="410" y="460" text-anchor="middle" class="small" fill="#1e2b32">3P9WebHk...cQeRA3</text>
+<text x="410" y="474" text-anchor="middle" class="small muted">FBI-listed sample wallet</text>
+<rect x="318" y="506" width="184" height="36" rx="5" fill="#fff1cc" stroke="#9a6200" stroke-width="1"/>
+<text x="410" y="522" text-anchor="middle" class="small" fill="#1e2b32">bc1qp2vv...2ga4ge</text>
+<text x="410" y="536" text-anchor="middle" class="small muted">FBI-listed sample wallet</text>
+<rect x="598" y="102" width="184" height="36" rx="5" fill="#d7f0ff" stroke="#22627d" stroke-width="1"/>
+<text x="690" y="118" text-anchor="middle" class="small" fill="#1e2b32">12CBM4Uu...J93qLx</text>
+<text x="690" y="132" text-anchor="middle" class="small muted">Observed next-hop from sampled</text>
+<rect x="598" y="172" width="184" height="36" rx="5" fill="#d7f0ff" stroke="#22627d" stroke-width="1"/>
+<text x="690" y="188" text-anchor="middle" class="small" fill="#1e2b32">18fPjXb6...aS5q7A</text>
+<text x="690" y="202" text-anchor="middle" class="small muted">Observed next-hop from sampled</text>
+<rect x="598" y="242" width="184" height="36" rx="5" fill="#d7f0ff" stroke="#22627d" stroke-width="1"/>
+<text x="690" y="258" text-anchor="middle" class="small" fill="#1e2b32">1Am8GT5T...eN91TC</text>
+<text x="690" y="272" text-anchor="middle" class="small muted">Observed next-hop from sampled</text>
+<rect x="598" y="312" width="184" height="36" rx="5" fill="#d7f0ff" stroke="#22627d" stroke-width="1"/>
+<text x="690" y="328" text-anchor="middle" class="small" fill="#1e2b32">1Mc7QNL7...g96GyC</text>
+<text x="690" y="342" text-anchor="middle" class="small muted">Observed next-hop from sampled</text>
+<rect x="598" y="382" width="184" height="36" rx="5" fill="#d7f0ff" stroke="#22627d" stroke-width="1"/>
+<text x="690" y="398" text-anchor="middle" class="small" fill="#1e2b32">1PBSfSxL...m5vPMH</text>
+<text x="690" y="412" text-anchor="middle" class="small muted">Observed next-hop from sampled</text>
+<rect x="598" y="452" width="184" height="36" rx="5" fill="#d7f0ff" stroke="#22627d" stroke-width="1"/>
+<text x="690" y="468" text-anchor="middle" class="small" fill="#1e2b32">35aRFHwp...CB7LWy</text>
+<text x="690" y="482" text-anchor="middle" class="small muted">Observed next-hop from sampled</text>
+<rect x="598" y="522" width="184" height="36" rx="5" fill="#d7f0ff" stroke="#22627d" stroke-width="1"/>
+<text x="690" y="538" text-anchor="middle" class="small" fill="#1e2b32">3M7eR2Ni...Mehnkf</text>
+<text x="690" y="552" text-anchor="middle" class="small muted">Observed next-hop from sampled</text>
+<rect x="598" y="592" width="184" height="36" rx="5" fill="#d7f0ff" stroke="#22627d" stroke-width="1"/>
+<text x="690" y="608" text-anchor="middle" class="small" fill="#1e2b32">bc1qw7h9...wwfuve</text>
+<text x="690" y="622" text-anchor="middle" class="small muted">Observed next-hop from sampled</text>
+<rect x="888" y="62" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="980" y="78" text-anchor="middle" class="small" fill="#1e2b32">163fdb3W...KzqgM9</text>
+<text x="980" y="92" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<rect x="888" y="112" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="980" y="128" text-anchor="middle" class="small" fill="#1e2b32">19kWDy5x...w3AKu8</text>
+<text x="980" y="142" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<rect x="888" y="162" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="980" y="178" text-anchor="middle" class="small" fill="#1e2b32">1McLqJfx...Bq1QEM</text>
+<text x="980" y="192" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<rect x="888" y="212" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="980" y="228" text-anchor="middle" class="small" fill="#1e2b32">1MuyDUTS...bbEqR7</text>
+<text x="980" y="242" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<rect x="888" y="262" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="980" y="278" text-anchor="middle" class="small" fill="#1e2b32">1PUi1wFT...5Gd59g</text>
+<text x="980" y="292" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<rect x="888" y="312" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="980" y="328" text-anchor="middle" class="small" fill="#1e2b32">32DLPDmJ...g5aCtA</text>
+<text x="980" y="342" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<rect x="888" y="362" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="980" y="378" text-anchor="middle" class="small" fill="#1e2b32">3A324Sjt...fUpRZE</text>
+<text x="980" y="392" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<rect x="888" y="412" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="980" y="428" text-anchor="middle" class="small" fill="#1e2b32">3J9ETD5S...oodLEY</text>
+<text x="980" y="442" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<rect x="888" y="462" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="980" y="478" text-anchor="middle" class="small" fill="#1e2b32">3NKrhuWd...WbzMEm</text>
+<text x="980" y="492" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<rect x="888" y="512" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="980" y="528" text-anchor="middle" class="small" fill="#1e2b32">bc1q4hk4...v85tln</text>
+<text x="980" y="542" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<rect x="888" y="562" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="980" y="578" text-anchor="middle" class="small" fill="#1e2b32">bc1qdtu8...fsw22r</text>
+<text x="980" y="592" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<rect x="888" y="612" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="980" y="628" text-anchor="middle" class="small" fill="#1e2b32">bc1qjnnh...xx9mcd</text>
+<text x="980" y="642" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<rect x="888" y="662" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="980" y="678" text-anchor="middle" class="small" fill="#1e2b32">bc1qwc07...sl03c5</text>
+<text x="980" y="692" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<rect x="888" y="712" width="184" height="36" rx="5" fill="#edf1f4" stroke="#5c6770" stroke-width="1"/>
+<text x="980" y="728" text-anchor="middle" class="small" fill="#1e2b32">bc1qyqsm...gnhwr4</text>
+<text x="980" y="742" text-anchor="middle" class="small muted">Unlabeled public-chain address</text>
+<line x1="32" y1="778" x2="68" y2="778" stroke="#8e7be1" stroke-width="5" opacity="0.7"/>
+<text x="78" y="782" class="small muted">Inflow to seed</text>
+<line x1="202" y1="778" x2="238" y2="778" stroke="#d9992b" stroke-width="5" opacity="0.7"/>
+<text x="248" y="782" class="small muted">Seed outflow</text>
+<line x1="372" y1="778" x2="408" y2="778" stroke="#8b9aa4" stroke-width="5" opacity="0.7"/>
+<text x="418" y="782" class="small muted">Next-hop onward</text>
+</svg>

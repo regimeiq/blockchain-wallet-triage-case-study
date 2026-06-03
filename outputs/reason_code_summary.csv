@@ -1,0 +1,10 @@
+reason_code,meaning
+R1_PUBLIC_OFFICIAL_LABEL,Wallet appears in an FBI public statement about Harmony Horizon Bridge theft-related BTC wallets.
+R2_HIGH_VALUE_FLOW,Observed BTC value is at least 10 BTC.
+R3_MULTI_OUTPUT_DISTRIBUTION,"Transaction has multiple outputs, including one or more sampled FBI-listed wallets."
+R4_RECURRING_CHANGE_PATTERN,A recurring address appears across distribution transactions as an input and change-like output.
+R5_SEED_UTXO_CONSOLIDATION,Multiple UTXOs from the same sampled seed wallet are co-spent in one transaction.
+R6_NEXT_HOP_CHAINING,Observed next-hop wallet spends onward after receiving from a sampled seed wallet.
+R7_ROUND_NUMBER_SPLIT,Transaction includes a round-number output plus a remainder/change-like output.
+R8_UNLABELED_COUNTERPARTY,Counterparty is not identified by the public labels used in this case study.
+R9_DUST_OR_SPAM,"Very small value transfer, likely requiring separate spam/dusting review."
