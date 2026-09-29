@@ -4,6 +4,8 @@ Public-data blockchain wallet triage case study using FBI-listed Bitcoin wallets
 
 This is not a law-enforcement claim, product dashboard, or attribution engine. It does not identify private individuals, prove final cashout, or assign ownership to unlabeled counterparties.
 
+Portfolio page: https://wksprojects.com/blockchain-wallet-triage-case-study/
+
 ## Case Framing
 
 The seed wallets are a compact sample of Bitcoin addresses listed in a public FBI statement about the Harmony Horizon Bridge theft. The FBI source provides public context for the seed-wallet labels. Public mempool.space snapshots provide the transaction data used for the reproducible review queue.
